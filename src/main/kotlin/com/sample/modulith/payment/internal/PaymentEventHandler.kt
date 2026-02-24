@@ -15,7 +15,6 @@ class PaymentEventHandler(
     // @ApplicationModuleListener = AFTER_COMMIT + REQUIRES_NEW TX
     @ApplicationModuleListener
     fun handle(event: OrderEvent) {
-        throw RuntimeException("강제 테스트")
         val payment = paymentRepository.save(
             Payment(orderId = event.orderId, amount = event.totalPrice)
         )
