@@ -5,21 +5,22 @@ import com.sample.modulith.order.internal.Order
 import com.sample.modulith.order.internal.OrderRepository
 import org.springframework.context.ApplicationEventPublisher
 import org.springframework.stereotype.Service
+import org.springframework.transaction.annotation.Transactional
 
 @Service
 class OrderService(
     private val orderRepository: OrderRepository,
     private val applicationEventPublisher: ApplicationEventPublisher,
 ) {
-    fun order(menu: List<MenuItem>) {
-        // 주문
+    @Transactional
+    fun order(menu: List<MenuItem>): OrderResponse {
         val order = orderRepository.save(Order(menuItems = menu.toMutableList()))
-        // 이벤트 발행
         applicationEventPublisher.publishEvent(
             OrderEvent(
-                orderId = order.id.toString(),
+                orderId = order.id,
                 totalPrice = order.totalPrice,
             )
         )
+        return OrderResponse(orderId = order.id, status = order.status)
     }
 }
