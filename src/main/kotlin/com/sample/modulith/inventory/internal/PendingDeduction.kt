@@ -1,6 +1,6 @@
 package com.sample.modulith.inventory.internal
 
-import com.sample.modulith.order.event.OrderItemType
+import com.sample.modulith.events.OrderItemType
 import jakarta.persistence.CollectionTable
 import jakarta.persistence.Column
 import jakarta.persistence.ElementCollection

@@ -1,9 +1,9 @@
 package com.sample.modulith.order
 
+import com.sample.modulith.events.OrderEvent
+import com.sample.modulith.events.OrderItemType
 import com.sample.modulith.inventory.InventoryService
 import com.sample.modulith.inventory.MenuId
-import com.sample.modulith.order.event.OrderEvent
-import com.sample.modulith.order.event.OrderItemType
 import com.sample.modulith.order.internal.Order
 import com.sample.modulith.order.internal.OrderRepository
 import org.springframework.context.ApplicationEventPublisher

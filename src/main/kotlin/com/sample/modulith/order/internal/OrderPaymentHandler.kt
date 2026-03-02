@@ -1,6 +1,6 @@
 package com.sample.modulith.order.internal
 
-import com.sample.modulith.payment.event.PaymentCompletedEvent
+import com.sample.modulith.events.PaymentCompletedEvent
 import org.springframework.data.repository.findByIdOrNull
 import org.springframework.modulith.events.ApplicationModuleListener
 import org.springframework.stereotype.Component

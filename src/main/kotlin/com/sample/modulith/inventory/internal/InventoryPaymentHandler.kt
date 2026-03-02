@@ -2,7 +2,7 @@ package com.sample.modulith.inventory.internal
 
 import com.sample.modulith.inventory.InventoryService
 import com.sample.modulith.inventory.MenuId
-import com.sample.modulith.payment.event.PaymentCompletedEvent
+import com.sample.modulith.events.PaymentCompletedEvent
 import org.springframework.modulith.events.ApplicationModuleListener
 import org.springframework.stereotype.Component
 

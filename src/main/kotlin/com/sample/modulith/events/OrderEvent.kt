@@ -1,4 +1,4 @@
-package com.sample.modulith.order.event
+package com.sample.modulith.events
 
 data class OrderEvent(
     val orderId: Long,

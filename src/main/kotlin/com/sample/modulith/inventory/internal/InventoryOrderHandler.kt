@@ -1,6 +1,6 @@
 package com.sample.modulith.inventory.internal
 
-import com.sample.modulith.order.event.OrderEvent
+import com.sample.modulith.events.OrderEvent
 import org.springframework.modulith.events.ApplicationModuleListener
 import org.springframework.stereotype.Component
 
