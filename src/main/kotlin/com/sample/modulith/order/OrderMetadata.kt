@@ -4,5 +4,8 @@ import org.springframework.modulith.ApplicationModule
 import org.springframework.modulith.PackageInfo
 
 @PackageInfo
-@ApplicationModule(displayName = "order")
+@ApplicationModule(
+    displayName = "order",
+    allowedDependencies = ["payment::event", "inventory"],
+)
 class OrderMetadata
