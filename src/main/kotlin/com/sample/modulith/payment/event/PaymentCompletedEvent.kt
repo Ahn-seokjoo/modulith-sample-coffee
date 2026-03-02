@@ -1,4 +1,4 @@
-package com.sample.modulith.payment
+package com.sample.modulith.payment.event
 
 data class PaymentCompletedEvent(
     val orderId: Long,

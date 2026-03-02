@@ -1,7 +1,7 @@
 package com.sample.modulith.payment.internal
 
 import com.sample.modulith.order.event.OrderEvent
-import com.sample.modulith.payment.PaymentCompletedEvent
+import com.sample.modulith.payment.event.PaymentCompletedEvent
 import org.springframework.context.ApplicationEventPublisher
 import org.springframework.modulith.events.ApplicationModuleListener
 import org.springframework.stereotype.Component
